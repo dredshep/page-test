@@ -1,1 +1,1 @@
-visit this page at [dredshep.github.com/page-test](https://dredshep.github.com/page-test)
+visit this page at [dredshep.github.io/page-test](https://dredshep.github.io/page-test)
